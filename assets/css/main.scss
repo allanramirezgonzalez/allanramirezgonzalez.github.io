@@ -104,3 +104,12 @@
   margin-top: 4px;
   margin-right: 8px; /* Espacio extra para que el texto no se pegue al ícono */
 }
+
+/* Justificar texto de la biografía en la barra lateral izquierda */
+.sidebar .author__bio {
+  text-align: justify;
+}
+
+.page__content li {
+  text-align: justify;
+}

@@ -26,9 +26,9 @@ author:
   avatar           : "profile.png"
   name             : "Allan Francisco Ramirez Gonzalez"
   pronouns         : #"he/him"  
-  bio              : "Economist from UNAM. Head of Department of Social Development Information Exploitation at INEGI and Research Assistant at the Postgraduate Unit of Economics, UNAM. Focused on data-driven decision making, remote sensing, and machine learning applied to socioeconomic research."
+  bio              : "Economist from UNAM. Head of Department of Social Development Information Exploitation at INEGI and Research Assistant at the Postgraduate Unit of Economics, UNAM."
   location         : "Mexico City, Mexico"
-  employer         : "INEGI & UNAM"
+  employer         : "INEGI"
   uri              : # URL
   email            : #"none@example.org" 
 
