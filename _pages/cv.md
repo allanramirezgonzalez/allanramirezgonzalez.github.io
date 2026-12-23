@@ -10,10 +10,10 @@ redirect_from:
 {% include base_path %}
 
 ### 🇲🇽 Versión en Español
-* **[CV Académico (Octubre 2026)](/files/Cv_academico_esp_octubre_2026.pdf)**
+* **[CV Académico (Diciembre 2026)](/files/Cv_academico_esp_diciembre_2026.pdf)**
 
 ### 🇺🇸 English Version
-* **[Academic CV (October 2026)](/files/Cv_academico_ingles_octubre_2026.pdf)**
+* **[Academic CV (December 2026)](/files/Cv_academico_ingles_diciembre_2026.pdf)**
 
 ---
 
@@ -43,6 +43,7 @@ redirect_from:
   * *Febrero 2025 – Junio 2026* / February 2025 – June 2026
 
 ## Cursos de Actualización y Capacitación / Training & Courses
+* **Child poverty and inequalities: Advanced online research methods course** — PUED-UNAM, Equity for Children & ACEIR (27 h, *octubre – noviembre 2026* / October – November 2026).
 * **Inteligencia Artificial Aplicada / Applied Artificial Intelligence** — Tecnológico de Monterrey (30 h, *septiembre – octubre 2026*).
 * **Curso de Verano sobre Estudios del Desarrollo para México y Centroamérica** — ELADES e ILPES (CEPAL) junto al PUED-UNAM (48 h, *junio 2026*, Ciudad de México).
 * **Técnicas y análisis económico de estimaciones de indicadores de desigualdad, exclusión social y pobreza en «R»** — Instituto de Investigaciones Económicas, UNAM (30 h, *marzo – abril 2026*, Ciudad de México).

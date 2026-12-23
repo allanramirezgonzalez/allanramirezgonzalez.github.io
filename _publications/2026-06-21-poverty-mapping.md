@@ -1,7 +1,7 @@
 ---
 title: "Exploring and evaluating multisource remote sensing for poverty mapping in Mexico: Integrating Geomedian and VIIRS night-time light data"
 collection: publications
-category: manuscripts
+category: chapters
 permalink: /publication/2026-03-24-poverty-mapping
 excerpt: 'Evaluating the integration of daytime satellite imagery and nighttime light (VIIRS) data for predicting and mapping multidimensional poverty in Mexico.'
 date: 2026-03-24
